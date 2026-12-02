@@ -1,6 +1,5 @@
 Mouse Gesture and Wheel Action
 ==============================
 
-マウスジェスチャーChrome拡張
-
-https://chromewebstore.google.com/detail/mouse-gesture-and-wheel-a/mgonafaalkhlmjjelcgikignigmjhmjj
+Personal fork to add features:
+1) Context-aware starting point of a gesture, so starting on a link is different than starting on an image or on a blank place
